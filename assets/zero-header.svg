@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="208" viewBox="0 0 880 208" role="img" aria-label="Zero — UZero24. Code and stories.">
+  <defs><linearGradient id="base" x2="1" y2=".5"><stop stop-color="#101a30"/><stop offset="1" stop-color="#182b4b"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" fill="none" stroke="#92b5f4" stroke-opacity=".09"/></pattern></defs>
+  <rect width="880" height="208" rx="12" fill="url(#base)"/>
+  <rect x="510" width="370" height="208" rx="12" fill="url(#grid)"/>
+  <path d="M535 27H842V181H535M671 104h170M756 26v154" fill="none" stroke="#7199df" stroke-width=".8" stroke-opacity=".3" stroke-dasharray="3 6"/>
+  <circle cx="730" cy="104" r="84" fill="none" stroke="#78a0de" stroke-opacity=".24"/>
+  <circle cx="730" cy="104" r="62" fill="none" stroke="#78a0de" stroke-opacity=".16"/>
+  <path d="M40 30h34" stroke="#f6c543" stroke-width="4" stroke-linecap="round"/>
+  <text x="42" y="64" fill="#a4bcdf" font-family="monospace" font-size="13" letter-spacing="2">U Z E R O 2 4</text>
+  <text x="40" y="122" fill="#f5f8ff" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700" letter-spacing="-2">Zero<tspan fill="#f6c543">.</tspan></text>
+  <text x="43" y="155" fill="#c2d2ee" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing=".4">Code &amp; stories.</text>
+  <path d="M43 177H458" stroke="#516b9b" stroke-opacity=".65"/>
+  <text x="43" y="192" fill="#839abf" font-family="monospace" font-size="9" letter-spacing="2.3">PROJECTS / OPEN SOURCE / EXPERIMENTS</text>
+  <g transform="translate(628 35) scale(.235) translate(-265 -48)"><g stroke="#080f36" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M310 167Q297 165 303 185L358 518Q360 540 382 530L905 628 1086 309Q1098 283 1070 285L817 297 730 91Q719 65 701 88L554 254Z" fill="#0735b8"/>
+    <path d="M310 167 554 254 486 330Z" fill="#078df0"/>
+    <path d="M817 297 1070 285Q1086 285 1084 294L852 383Z" fill="#078df0"/>
+    <path d="M486 330 701 88Q714 73 720 82L659 440Z" fill="#90c0fc"/>
+    <path d="M720 82 852 383 659 440Z" fill="#6489ef"/>
+    <path d="M310 167 486 330 659 440 358 501Z" fill="#0838c1"/>
+    <path d="M358 501Q743 430 1084 294L905 628Q627 496 358 526Z" fill="#0734b5"/>
+  </g>
+  <ellipse cx="895" cy="477" rx="48" ry="88" transform="rotate(36 895 477)" fill="none" stroke="#ffc31a" stroke-width="26"/></g>
+  <path d="M856 30v148" stroke="#f6c543" stroke-width="2" stroke-opacity=".8"/>
+</svg>
