@@ -11,13 +11,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/UZero24/outfit-recommender">Outfit Recommender</a> ·
-  <a href="https://github.com/UZero24/cs2-demo-clipper">CS2 Demo Clipper</a> ·
-  <a href="https://github.com/UZero24/dsh-client-ui-dracula">Dracula Theme</a> ·
-  <a href="https://github.com/MaaAssistantArknights/MaaAssistantArknights/pull/19777">MAA Contribution</a>
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/UZero24/UZero24/output/snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/UZero24/UZero24/output/snake.svg" alt="GitHub contribution snake" width="100%" />
