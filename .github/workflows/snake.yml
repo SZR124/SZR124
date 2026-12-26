@@ -15,6 +15,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # The generator uses only the repository-scoped, read-only GitHub token.
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 5
