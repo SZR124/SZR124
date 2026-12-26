@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="148" viewBox="0 0 960 148">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0b213d"/>
+      <stop offset="1" stop-color="#245d99"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="960" height="148" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="148" fill="url(#sky)"/>
+    <path d="M-20 120C140 79 270 151 442 112S751 54 980 114V168H-20Z" fill="#69b8ed" opacity=".12"/>
+    <path d="M-20 137C142 104 280 164 448 128S748 86 980 126V168H-20Z" fill="#7ed0fc" opacity=".22"/>
+    <path d="M-20 136C142 103 280 163 448 127S748 85 980 125" fill="none" stroke="#b7e5ff" stroke-opacity=".46" stroke-width="1.2"/>
+    <text x="42" y="79" fill="#f2f8ff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="33" font-weight="600" letter-spacing="1">UZero24</text>
+    <g transform="translate(806 38)" stroke-linejoin="round">
+      <path d="M0 48 49 0 100 48 84 71 16 71Z" fill="#5a9bd6" stroke="#a7d5f4" stroke-width="1.7"/>
+      <path d="M0 48 48 38 49 0M48 38 100 48M16 71 48 38 84 71" fill="none" stroke="#c1e1fa" stroke-opacity=".83" stroke-width="1.5"/>
+      <path d="M0 48 16 71 48 38Z" fill="#2a609d"/>
+      <path d="M100 48 84 71 48 38Z" fill="#285b90"/>
+      <text x="49" y="60" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#ffcf72">0</text>
+    </g>
+  </g>
+</svg>
